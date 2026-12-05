@@ -170,7 +170,7 @@
           y="0"
           width="23.51"
           height="8"
-          fill="#858585"
+          fill="#3d6ac9"
         />
       
         <rect
@@ -238,7 +238,7 @@
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
-      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <circle cx="5" cy="6" r="5" fill="#3d6ac9" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
         Lean 9.40%
       </text>
