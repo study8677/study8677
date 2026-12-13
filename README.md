@@ -39,31 +39,31 @@
 
 ### Priority Showcase / 重点展示项目（3 项）
 
-- **[Readme.skill](https://github.com/study8677/Readme.skill)** ([`v2.5.1`](https://github.com/study8677/Readme.skill/releases/tag/v2.5.1) · `main` plugin `2.6.0` · [阮一峰周刊 #395](https://www.ruanyifeng.com/blog/2026/05/weekly-issue-395.html))
+- **[Readme.skill](https://github.com/study8677/Readme.skill)** ([`v2.6.0`](https://github.com/study8677/Readme.skill/releases/tag/v2.6.0) · [阮一峰周刊 #395](https://www.ruanyifeng.com/blog/2026/05/weekly-issue-395.html))
   - **CN/EN**: 100% 本地只读运行的 AI 编程档案与年度报告 Skill —— 把 Claude Code / Codex CLI 历史或月度计数转化为默认匿名的开发者画像与 1080×1920 竖屏 SVG 海报。*100% local &amp; read-only skill turning Claude Code / Codex history into anonymized developer profiles, annual recaps, and SVG posters.*
-  - **Try offline demo / 离线预览年报** (`main`):
+  - **Try offline demo / 离线预览年报** (`v2.6.0` / `main`):
     ```sh
     git clone https://github.com/study8677/Readme.skill.git && cd Readme.skill
     python3 skills/readme-skill/scripts/year_report.py --demo
     ```
-  - **Install in Claude Code / 插件安装**: `/plugin marketplace add study8677/Readme.skill` → `/plugin install readme-skill@study8677`
+  - **Install / 安装**: Claude Code `/plugin marketplace add study8677/Readme.skill` → `/plugin install readme-skill@study8677` (or [`v2.6.0` release archive](https://github.com/study8677/Readme.skill/releases/tag/v2.6.0))
 
-- **[Agent_View_Controller-AVC](https://github.com/study8677/Agent_View_Controller-AVC)** ([`v0.4.0`](https://github.com/study8677/Agent_View_Controller-AVC/releases/tag/v0.4.0) · [阮一峰周刊 #397](https://www.ruanyifeng.com/blog/2026/05/weekly-issue-397.html))
+- **[Agent_View_Controller-AVC](https://github.com/study8677/Agent_View_Controller-AVC)** ([`v0.5.0`](https://github.com/study8677/Agent_View_Controller-AVC/releases/tag/v0.5.0) · [Demo GIF](https://github.com/study8677/Agent_View_Controller-AVC/blob/main/docs/avc-demo.gif) · [阮一峰周刊 #397](https://www.ruanyifeng.com/blog/2026/05/weekly-issue-397.html))
   - **CN/EN**: 面向 CLI 编码 Agent 的原生交互审查视图层（`JSON in → 原生交互界面审查 → 修改后 JSON out`），让人类在 Agent 执行前确认、重排或跳过步骤。*The visual human-in-the-loop layer for CLI coding agents (`JSON in -> interactive native UI -> edited JSON out`).*
-  - **Install macOS binary (`v0.4.0` via [`homebrew-tap`](https://github.com/study8677/homebrew-tap))**:
+  - **Install macOS binary (`v0.5.0` via [`homebrew-tap`](https://github.com/study8677/homebrew-tap)) &amp; built-in demos**:
     ```sh
     brew install study8677/tap/avc
-    printf '%s\n' '{"view":"plan","title":"Review docs","editable":true,"data":{"steps":[{"id":1,"label":"Check install","status":"pending"},{"id":2,"label":"Add screenshot","status":"pending"}]}}' | avc --no-threshold
+    avc demo              # Open interactive plan review (or: avc demo graph)
     ```
-  - **Built-in demos on `main` (Go 1.25.6+ on macOS)**: `CGO_ENABLED=1 go build -o avc . && ./avc demo` (or `./avc demo graph`)
+  - **Agent integrations / Agent 集成示例**: [`examples/claude-code-plan.sh`](https://github.com/study8677/Agent_View_Controller-AVC/blob/main/examples/claude-code-plan.sh) · [`examples/codex-review.sh`](https://github.com/study8677/Agent_View_Controller-AVC/blob/main/examples/codex-review.sh)
 
 - **[llm-router](https://github.com/study8677/llm-router)** ([`v0.1.1`](https://github.com/study8677/llm-router/releases/tag/v0.1.1))
   - **CN/EN**: 自托管 OpenAI 兼容智能路由网关，提供 `auto` / `auto-coding` / `auto-longtext` 虚拟模型，支持 SSE 流式、工具调用、多模态透传、失败 fallback 与本地 `/admin` 控制台。*Self-hosted OpenAI-compatible AI Gateway with cost-aware `auto` / `auto-coding` / `auto-longtext` routing, SSE streaming, tool calling, multimodal passthrough &amp; `/admin` UI.*
-  - **Run checks &amp; gateway locally (Node.js ≥ 20)**:
+  - **Try offline local demo &amp; checks (Node.js ≥ 20)**:
     ```sh
     git clone https://github.com/study8677/llm-router.git && cd llm-router
-    npm install && npm run check
-    cp .env.example .env && npm start   # Admin UI: http://127.0.0.1:8787/admin
+    npm ci && npm run demo -- --check   # Or interactive demo: npm run demo
+    npm run check                        # Build + full test suite
     ```
 
 ---
@@ -84,9 +84,9 @@
 | Project | Description (CN / EN) | Verified Try / Install |
 | :--- | :--- | :--- |
 | [**repobrain**](https://github.com/study8677/repobrain) | 本地跨仓代码知识与依赖追踪引擎（[`v0.4.0`](https://github.com/study8677/repobrain/releases/tag/v0.4.0)）。<br/>*Local cross-repo code context &amp; dependency engine.* | [`INSTALL.md`](https://github.com/study8677/repobrain/blob/main/INSTALL.md) |
-| [**Readme.skill**](https://github.com/study8677/Readme.skill) | 本地 AI 编程年度报告、月度画像与 SVG 海报生成（[`v2.5.1`](https://github.com/study8677/Readme.skill/releases/tag/v2.5.1)）。<br/>*Local AI coding recap &amp; developer profile generator.* | `python3 skills/readme-skill/scripts/year_report.py --demo` |
-| [**Agent_View_Controller-AVC**](https://github.com/study8677/Agent_View_Controller-AVC) | CLI Agent 原生可视化计划/图谱审查器（[`v0.4.0`](https://github.com/study8677/Agent_View_Controller-AVC/releases/tag/v0.4.0)）。<br/>*Native visual plan &amp; graph review layer for CLI agents.* | `brew install study8677/tap/avc` |
-| [**llm-router**](https://github.com/study8677/llm-router) | OpenAI 兼容自托管智能路由网关（[`v0.1.1`](https://github.com/study8677/llm-router/releases/tag/v0.1.1)）。<br/>*Self-hosted OpenAI-compatible smart model router.* | `npm install && npm run check` |
+| [**Readme.skill**](https://github.com/study8677/Readme.skill) | 本地 AI 编程年度报告、月度画像与 SVG 海报生成（[`v2.6.0`](https://github.com/study8677/Readme.skill/releases/tag/v2.6.0)）。<br/>*Local AI coding recap &amp; developer profile generator.* | `python3 skills/readme-skill/scripts/year_report.py --demo` |
+| [**Agent_View_Controller-AVC**](https://github.com/study8677/Agent_View_Controller-AVC) | CLI Agent 原生可视化计划/图谱审查器（[`v0.5.0`](https://github.com/study8677/Agent_View_Controller-AVC/releases/tag/v0.5.0)）。<br/>*Native visual plan &amp; graph review layer for CLI agents.* | `brew install study8677/tap/avc` |
+| [**llm-router**](https://github.com/study8677/llm-router) | OpenAI 兼容自托管智能路由网关（[`v0.1.1`](https://github.com/study8677/llm-router/releases/tag/v0.1.1)）。<br/>*Self-hosted OpenAI-compatible smart model router.* | `npm ci && npm run demo -- --check` |
 | [**open-gpt-live**](https://github.com/study8677/open-gpt-live) | 开源实时语音 AI：自适应 VAD、延迟遥测、可打断 TTS 与 TypeScript WebSocket 网关。<br/>*Open-source realtime voice AI with adaptive VAD &amp; TS gateway.* | `pnpm install --frozen-lockfile && pnpm demo` |
 | [**rename**](https://github.com/study8677/rename) | 自动重命名并跨 8 款工具检索 AI 编程会话（[`v1.0.1`](https://github.com/study8677/rename/releases/tag/v1.0.1)）。<br/>*Auto-rename &amp; search AI coding sessions across 8 tools.* | `pipx install git+https://github.com/study8677/rename.git` |
 | [**Lling0000/OpenCMO**](https://github.com/Lling0000/OpenCMO) | 多 Agent 协作开源 AI 营销自动化系统（协作项目）。<br/>*Multi-agent open-source AI Chief Marketing Officer.* | [aidcmo.com](https://www.aidcmo.com/) |
