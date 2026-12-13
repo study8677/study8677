@@ -79,7 +79,7 @@
 | [**Lling0000/Vibe_coding_guide**](https://github.com/Lling0000/Vibe_coding_guide) | 中文优先的 Vibe Coding / AI 工程工作流指南（Specs / Worktrees / CI / Review）。<br/>*Chinese-first Vibe Coding engineering workflow guide.* | [Docs Site](https://lling0000.github.io/Vibe_coding_guide/) |
 | [**easy-claude-code**](https://github.com/study8677/easy-claude-code) | 把 AI Agent 拆到只剩核心骨架的入门学习项目与练习路线。<br/>*Minimalist hands-on guide to building a working coding agent.* | [Repository](https://github.com/study8677/easy-claude-code) |
 
-### 🛠️ Track 2 · 工具试用 (Tool Trials)
+### 🔧 Track 2 · 工具试用 (Tool Trials)
 
 | Project | Description (CN / EN) | Verified Try / Install |
 | :--- | :--- | :--- |
