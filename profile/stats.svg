@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">JingWen Fan&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 4602, Total Commits  (last year) : 6131, Total PRs: 176, Total Issues: 112, Contributed to (last year): 41</desc>
+        <desc id="descId">Total Stars Earned: 4605, Total Commits  (last year) : 6136, Total PRs: 176, Total Issues: 112, Contributed to (last year): 41</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 8.548697003634508;
+        stroke-dashoffset: 8.548116682533342;
       }
     }
   
